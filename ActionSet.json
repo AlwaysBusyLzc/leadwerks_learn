@@ -1,0 +1,289 @@
+{
+    "comment-profiles": "https://registry.khronos.org/OpenXR/specs/1.0/html/xrspec.html#semantic-path-interaction-profiles",
+    "comment-generic-extension": "https://registry.khronos.org/OpenXR/specs/1.1/html/xrspec.html#XR_KHR_generic_controller",
+    "oculus touch profile": "https://registry.khronos.org/OpenXR/specs/1.0/html/xrspec.html#_oculus_touch_controller_profile",
+    "valve index profile": "https://registry.khronos.org/OpenXR/specs/1.0/html/xrspec.html#_valve_index_controller_profile",
+    "htc vive profile": "https://registry.khronos.org/OpenXR/specs/1.0/html/xrspec.html#_htc_vive_controller_profile",
+    "actionset":
+    {
+        "thumbstick-touch-right":
+        {
+            "type": 1,
+            "bindings":
+            {
+                "/interaction_profiles/oculus/touch_controller": "/user/hand/right/input/thumbstick/touch",
+                "/interaction_profiles/valve/index_controller": "/user/hand/right/input/thumbstick/touch",
+                "/interaction_profiles/htc/vive_controller": "/user/hand/right/input/trackpad/touch"
+            }
+        },
+        "thumbstick-touch-left":
+        {
+            "type": 1,
+            "bindings":
+            {
+                "/interaction_profiles/oculus/touch_controller": "/user/hand/left/input/thumbstick/touch",
+                "/interaction_profiles/valve/index_controller": "/user/hand/left/input/thumbstick/touch",
+                "/interaction_profiles/htc/vive_controller": "/user/hand/left/input/trackpad/touch"
+            }
+        },
+        "trigger-touch-right":
+        {
+            "type": 1,
+            "bindings":
+            {
+                "/interaction_profiles/oculus/touch_controller": "/user/hand/right/input/trigger/touch",
+                "/interaction_profiles/valve/index_controller": "/user/hand/right/input/trigger/touch"
+            }
+        },
+         "trigger-touch-left":
+        {
+            "type": 1,
+            "bindings":
+            {
+                "/interaction_profiles/oculus/touch_controller": "/user/hand/left/input/trigger/touch",
+                "/interaction_profiles/valve/index_controller": "/user/hand/left/input/trigger/touch"
+            }
+        },
+        "thumbstick-position-left":
+        {
+            "type": 3,
+            "bindings":
+            {
+
+                "/interaction_profiles/khr/generic_controller": "/user/hand/left/input/thumbstick",
+                "/interaction_profiles/valve/index_controller": "/user/hand/left/input/thumbstick",
+                "/interaction_profiles/oculus/touch_controller": "/user/hand/left/input/thumbstick",
+                "/interaction_profiles/htc/vive_controller": "/user/hand/left/input/trackpad"
+            }
+        },
+        "thumbstick-position-right":
+        {
+            "type": 3,
+            "bindings":
+            {
+                "/interaction_profiles/khr/generic_controller": "/user/hand/right/input/thumbstick",
+                "/interaction_profiles/valve/index_controller": "/user/hand/right/input/thumbstick",
+                "/interaction_profiles/oculus/touch_controller": "/user/hand/right/input/thumbstick",
+                "/interaction_profiles/htc/vive_controller": "/user/hand/right/input/trackpad"
+            }
+        },
+        "primary-touch-right":
+        {
+            "type": 1,
+            "bindings":
+            {
+                "/interaction_profiles/oculus/touch_controller": "/user/hand/right/input/a/touch",
+                "/interaction_profiles/valve/index_controller": "/user/hand/right/input/a/touch"
+            }
+        },
+        "secondary-touch-right":
+        {
+            "type": 1,
+            "bindings":
+            {
+                "/interaction_profiles/oculus/touch_controller": "/user/hand/right/input/b/touch",
+                "/interaction_profiles/valve/index_controller": "/user/hand/right/input/b/touch"
+            }
+        },
+        "primary-touch-left":
+        {
+            "type": 1,
+            "bindings":
+            {
+                "/interaction_profiles/oculus/touch_controller": "/user/hand/left/input/x/touch",
+                "/interaction_profiles/valve/index_controller": "/user/hand/left/input/a/touch"
+            }
+        },
+        "secondary-touch-left":
+        {
+            "type": 1,
+            "bindings":
+            {
+                "/interaction_profiles/oculus/touch_controller": "/user/hand/left/input/y/touch",
+                "/interaction_profiles/valve/index_controller": "/user/hand/left/input/b/touch"
+            }
+        },
+        "primary-button-right":
+        {
+            "type": 1,
+            "bindings":
+            {
+                "/interaction_profiles/khr/simple_controller": "/user/hand/right/input/select/click",
+                "/interaction_profiles/khr/generic_controller": "/user/hand/right/input/primary/click",
+                "/interaction_profiles/oculus/touch_controller": "/user/hand/right/input/a/click",
+                "/interaction_profiles/htc/vive_controller": "/user/hand/right/input/trackpad/click",
+                "/interaction_profiles/valve/index_controller": "/user/hand/right/input/a/click"
+            }
+        },
+        "secondary-button-right":
+        {
+            "type": 1,
+            "bindings":
+            {
+                "/interaction_profiles/khr/simple_controller": "/user/hand/right/input/menu/click",
+                "/interaction_profiles/oculus/touch_controller": "/user/hand/right/input/b/click",
+                "/interaction_profiles/htc/vive_controller": "/user/hand/right/input/menu/click",
+                "/interaction_profiles/khr/generic_controller": "/user/hand/right/input/secondary/click",
+                "/interaction_profiles/valve/index_controller": "/user/hand/right/input/b/click"
+            }
+        },
+        "thumbstick-button-left":
+        {
+            "type": 1,
+            "bindings":
+            {
+                "/interaction_profiles/oculus/touch_controller": "/user/hand/left/input/thumbstick/click",
+                "/interaction_profiles/htc/vive_controller": "/user/hand/left/input/trackpad/click",
+                "/interaction_profiles/khr/generic_controller": "/user/hand/left/input/thumbstick/click",
+                "/interaction_profiles/valve/index_controller": "/user/hand/left/input/thumbstick/click"
+            }
+        },
+        "thumbstick-button-right":
+        {
+            "type": 1,
+            "bindings":
+            {
+                "/interaction_profiles/oculus/touch_controller": "/user/hand/right/input/thumbstick/click",
+                "/interaction_profiles/htc/vive_controller": "/user/hand/right/input/trackpad/click",
+                "/interaction_profiles/khr/generic_controller": "/user/hand/right/input/thumbstick/click",
+                "/interaction_profiles/valve/index_controller": "/user/hand/right/input/thumbstick/click"
+            }
+        },
+        "primary-button-left":
+        {
+            "type": 1,
+            "bindings":
+            {
+                "/interaction_profiles/khr/generic_controller": "/user/hand/left/input/primary/click",
+                "/interaction_profiles/khr/simple_controller": "/user/hand/left/input/select/click",
+                "/interaction_profiles/oculus/touch_controller": "/user/hand/left/input/x/click",
+                "/interaction_profiles/htc/vive_controller": "/user/hand/left/trackpad/click",
+                "/interaction_profiles/valve/index_controller": "/user/hand/left/input/a/click"
+            }
+        },
+        "secondary-button-left":
+        {
+            "type": 1,
+            "bindings":
+            {
+                "/interaction_profiles/khr/simple_controller": "/user/hand/left/input/menu/click",
+                "/interaction_profiles/oculus/touch_controller": "/user/hand/left/input/y/click",
+                "/interaction_profiles/htc/vive_controller": "/user/hand/left/input/menu/click",
+                "/interaction_profiles/khr/generic_controller": "/user/hand/left/input/secondary/click",
+                "/interaction_profiles/valve/index_controller": "/user/hand/left/input/b/click"              
+            }
+        },
+        "aim-pose-right":
+        {
+            "type": 4,
+            "bindings":
+            {
+                "/interaction_profiles/khr/simple_controller": "/user/hand/right/input/aim/pose",
+                "/interaction_profiles/oculus/touch_controller": "/user/hand/right/input/aim/pose",
+                "/interaction_profiles/htc/vive_controller": "/user/hand/right/input/aim/pose",
+                "/interaction_profiles/khr/generic_controller": "/user/hand/right/input/aim/pose",
+                "/interaction_profiles/valve/index_controller": "/user/hand/right/input/aim/pose"
+            }
+        },
+        "aim-pose-left":
+        {
+            "type": 4,
+            "bindings":
+            {
+                "/interaction_profiles/khr/simple_controller": "/user/hand/left/input/aim/pose",
+                "/interaction_profiles/oculus/touch_controller": "/user/hand/left/input/aim/pose",
+                "/interaction_profiles/htc/vive_controller": "/user/hand/left/input/aim/pose",
+                "/interaction_profiles/khr/generic_controller": "/user/hand/left/input/aim/pose",
+                "/interaction_profiles/valve/index_controller": "/user/hand/left/input/aim/pose"
+            }
+        },
+        "grip-pose-right":
+        {
+            "type": 4,
+            "bindings":
+            {
+                "/interaction_profiles/khr/simple_controller": "/user/hand/right/input/grip/pose",
+                "/interaction_profiles/oculus/touch_controller": "/user/hand/right/input/grip/pose",
+                "/interaction_profiles/htc/vive_controller": "/user/hand/right/input/grip/pose",
+                "/interaction_profiles/khr/generic_controller": "/user/hand/right/input/grip/pose",
+                "/interaction_profiles/valve/index_controller": "/user/hand/right/input/grip/pose"
+            }
+        },
+        "grip-pose-left":
+        {
+            "type": 4,
+            "bindings":
+            {
+                "/interaction_profiles/khr/simple_controller": "/user/hand/left/input/grip/pose",
+                "/interaction_profiles/oculus/touch_controller": "/user/hand/left/input/grip/pose",
+                "/interaction_profiles/htc/vive_controller": "/user/hand/left/input/grip/pose",
+                "/interaction_profiles/khr/generic_controller": "/user/hand/left/input/grip/pose",
+                "/interaction_profiles/valve/index_controller": "/user/hand/left/input/grip/pose"
+            }
+        },
+        "squeeze-value-right":
+        {
+            "type": 2,
+            "bindings":
+            {
+                "/interaction_profiles/khr/generic_controller": "/user/hand/right/input/squeeze/value",
+                "/interaction_profiles/oculus/touch_controller": "/user/hand/right/input/squeeze/value",
+                "/interaction_profiles/valve/index_controller": "/user/hand/right/input/squeeze/value"
+            }
+        },
+        "squeeze-value-left":
+        {
+            "type": 2,
+            "bindings":
+            {
+                "/interaction_profiles/khr/generic_controller": "/user/hand/left/input/squeeze/value",
+                "/interaction_profiles/oculus/touch_controller": "/user/hand/left/input/squeeze/value",
+                "/interaction_profiles/valve/index_controller": "/user/hand/left/input/squeeze/value"              
+            }
+        },
+        "trigger-value-right":
+        {
+            "type": 2,
+            "bindings":
+            {
+                "/interaction_profiles/khr/generic_controller": "/user/hand/right/input/trigger/value",
+                "/interaction_profiles/oculus/touch_controller": "/user/hand/right/input/trigger/value",
+                "/interaction_profiles/htc/vive_controller": "/user/hand/right/input/trigger/value",
+                "/interaction_profiles/valve/index_controller": "/user/hand/right/input/trigger/value"
+            }
+        },
+        "trigger-value-left":
+        {
+            "type": 2,
+            "bindings":
+            {
+                "/interaction_profiles/khr/generic_controller": "/user/hand/left/input/trigger/value",
+                "/interaction_profiles/oculus/touch_controller": "/user/hand/left/input/trigger/value",
+                "/interaction_profiles/htc/vive_controller": "/user/hand/left/input/trigger/value",
+                "/interaction_profiles/valve/index_controller": "/user/hand/left/input/trigger/value"
+            }
+        },
+        "haptic-feedback-right":
+        {
+            "type": 100,
+            "bindings":
+            {
+                "/interaction_profiles/khr/generic_controller": "/user/hand/right/output/haptic",
+                "/interaction_profiles/oculus/touch_controller": "/user/hand/right/output/haptic",
+                "/interaction_profiles/htc/vive_controller": "/user/hand/right/output/haptic",
+                "/interaction_profiles/valve/index_controller": "/user/hand/right/output/haptic"
+            }
+        },
+        "haptic-feedback-left":
+        {
+            "type": 100,
+            "bindings":
+            {
+                "/interaction_profiles/khr/generic_controller": "/user/hand/left/output/haptic",
+                "/interaction_profiles/oculus/touch_controller": "/user/hand/left/output/haptic",
+                "/interaction_profiles/htc/vive_controller": "/user/hand/left/output/haptic",
+                "/interaction_profiles/valve/index_controller": "/user/hand/left/output/haptic"
+            }
+        }
+    }
+}

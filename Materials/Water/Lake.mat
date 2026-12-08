@@ -1,0 +1,54 @@
+{
+	"material": {
+		"alphacutoff": 0.5,
+		"alphamask": false,
+		"backfaceculling": true,
+		"backfacelighting": false,
+		"blendmode": 1,
+		"blendsmoothing": 0.5,
+		"color": [
+			0.0235294122248888,
+			0.04313725605607033,
+			0.04313725605607033,
+			0.250980406999588
+		],
+		"depthmask": true,
+		"depthtest": true,
+		"displacement": [
+			0.0,
+			0.0
+		],
+		"displacementblend": 1.0,
+		"emission": [
+			0.0,
+			0.0,
+			0.0
+		],
+		"metallic": 1.0,
+		"nondirectional": false,
+		"normalscale": 1.0,
+		"occlusion": 0.0,
+		"opticaldensity": 0.10000000149011612,
+		"pickmode": false,
+		"refractionmodel": 1,
+		"roughness": 0.0,
+		"saturation": 1.0,
+		"shaderfamily": "Shaders/Water.fam",
+		"shadow": false,
+		"softedges": false,
+		"specularcolor": [
+			0.0,
+			0.0,
+			0.0
+		],
+		"specularweight": 1.0,
+		"tessellation": false,
+		"texturescroll": [
+			0.0,
+			0.0,
+			0.0
+		],
+		"thickness": 1.3329999446868896,
+		"vertexeffect": 0
+	}
+}

@@ -1,0 +1,20 @@
+{
+	"metadata":
+	{
+		"texture":
+		{
+			"clampmode": 0,
+			"filter": 1,
+			"format": 44,
+			"layers": 1,
+			"mipmaps": 11,
+			"size":
+			[
+				1024,
+				1024
+			],
+			"type": 1,
+			"vram": 5592404
+		}
+	}
+}

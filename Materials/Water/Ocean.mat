@@ -1,0 +1,55 @@
+{
+	"material": {
+		"alphacutoff": 0.5,
+		"backfaceculling": true,
+		"backfacelighting": false,
+		"blendmode": 1,
+		"blendsmoothing": 0.5,
+		"color": [
+			0.09019608050584793,
+			0.13333334028720856,
+			0.1411764770746231,
+			0.0470588281750679
+		],
+		"depthmask": true,
+		"depthtest": true,
+		"displacement": [
+			0.5,
+			-0.25
+		],
+		"displacementblend": 1.0,
+		"edgesoftness": 0.0,
+		"emission": [
+			0.0,
+			0.0,
+			0.0
+		],
+		"metallic": 1.0,
+		"nondirectional": false,
+		"normalscale": 1.0,
+		"occlusion": 0.0,
+		"opticaldensity": 1.0,
+		"pickmode": false,
+		"refractionmodel": 1,
+		"roughness": 0.0,
+		"saturation": 1.0,
+		"shaderfamily": "Shaders/Water.fam",
+		"shadow": false,
+		"specularcolor": [
+			0.0,
+			0.0,
+			0.0
+		],
+		"specularweight": 1.0,
+		"tessellation": false,
+		"texture1": "./water_foam.dds",
+		"texture2": "./foam_bubbles.dds",
+		"texturescroll": [
+			0.0,
+			0.0,
+			0.0
+		],
+		"thickness": 1.3329999446868896,
+		"vertexeffect": 0
+	}
+}
