@@ -1,0 +1,13 @@
+{
+	"metadata":
+	{
+		"materialfiles":
+		[
+			"Materials/Nature/bark_palm.mat",
+			"Materials/Nature/bark_pine.mat",
+			"Materials/Nature/broadleaf.mat",
+			"Materials/Nature/palm_frond.mat",
+			"Materials/Nature/pine_branch.mat"
+		]
+	}
+}

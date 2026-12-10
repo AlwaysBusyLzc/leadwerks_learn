@@ -1,0 +1,42 @@
+{
+	"scene": {
+		"entities": [
+			{
+				"castshadows": false,
+				"collisiontype": 0,
+				"components": {
+					"KubanExplorer": {
+						"mouselookspeed": 1.0,
+						"mousesmoothing": 1.2,
+						"movespeed": 60.0,
+						"msaa": 4,
+						"walkmode": false
+					}
+				},
+				"position": [
+					"0x0",
+					"0x42400000",
+					"0x0"
+				],
+				"rotation": [
+					"0x0",
+					"0x0",
+					"0x0"
+				],
+				"scale": [
+					"0x3f800000",
+					"0x3f800000",
+					"0x3f800000"
+				],
+				"camera": {
+					"fov": 65.0,
+					"range": [
+						1.2,
+						28000.0
+					]
+				},
+				"name": "KubanExplorerCamera"
+			}
+		]
+	}
+}

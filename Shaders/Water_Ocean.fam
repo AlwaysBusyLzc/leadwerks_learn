@@ -1,0 +1,19 @@
+{
+	"shaderfamily":
+	{
+		"root": "./PBR.fam",
+		"textures":
+		[
+			"Surface",
+			"Foam",
+			"Bubbles",
+			"White caps"
+		],
+		"shaders":
+		{
+			"vertex": "Shaders/Water/Ocean.vert",
+			"transparency": "Shaders/Water/Ocean_Transparent.frag",
+			"transparencyms": "Shaders/Water/Ocean_TransparentMS.frag"
+		}
+	}
+}

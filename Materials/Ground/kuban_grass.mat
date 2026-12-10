@@ -1,0 +1,53 @@
+{
+	"material": {
+		"alphacutoff": 0.5,
+		"alphamask": false,
+		"backfaceculling": true,
+		"backfacelighting": false,
+		"blendsmoothing": 0.6,
+		"color": [
+			0.32,
+			0.74,
+			0.22,
+			1.0
+		],
+		"displacement": [
+			0.05,
+			-0.025
+		],
+		"displacementblend": 1.0,
+		"emission": [
+			0.0,
+			0.0,
+			0.0
+		],
+		"metallic": 0.0,
+		"nondirectional": false,
+		"normalscale": 1.15,
+		"occlusion": 0.5,
+		"opticaldensity": 1.0,
+		"pickmode": true,
+		"refractionmodel": 0,
+		"roughness": 0.94,
+		"saturation": 1.15,
+		"shaderfamily": "Shaders/PBR.fam",
+		"shadow": true,
+		"specularcolor": [
+			1.0,
+			1.0,
+			1.0
+		],
+		"specularweight": 0.15,
+		"tessellation": false,
+		"texture0": "./grass01.dds",
+		"texture1": "./grass01_normal.dds",
+		"texturescroll": [
+			0.0,
+			0.0,
+			0.0
+		],
+		"thickness": 0.25,
+		"transparent": false,
+		"vertexeffect": 0
+	}
+}

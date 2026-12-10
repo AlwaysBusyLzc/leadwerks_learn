@@ -102,6 +102,16 @@ function Game:Initialize()
 	end
 	
 	self.window = CreateWindow(self.name, 0, 0, w, h, displays[1], style)
+	-- 当非原生分辨率全屏窗口创建失败时，依次回退至显示器原生分辨率全屏与居中窗口模式
+	if not self.window then
+		self.window = CreateWindow(self.name, 0, 0, displays[1].size.x, displays[1].size.y, displays[1], style)
+	end
+	if not self.window then
+		local fallbackStyle = WINDOW_TITLEBAR | WINDOW_CENTER | WINDOW_RESIZABLE
+		local fw = math.min(w or 1280, math.floor(displays[1].size.x * 0.85))
+		local fh = math.min(h or 720, math.floor(displays[1].size.y * 0.85))
+		self.window = CreateWindow(self.name, 0, 0, fw, fh, displays[1], fallbackStyle)
+	end
 	if not self.window then return false end
 	self.window:Activate()
 	

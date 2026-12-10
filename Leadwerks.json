@@ -1,8 +1,36 @@
 {
-	"project": {
+	"project":
+	{
+		"brushtexelspermeter": 400.0,
+		"customcolors":
+		[
+			"0xffffe5e5",
+			"0xffffe0b8",
+			"0xfffff2d6",
+			"0xfffff9eb",
+			"0xffe4f7e8",
+			"0xffd9f4f7",
+			"0xffd6e8ff",
+			"0xff8fb3d9",
+			"0xffff1744",
+			"0xffff5722",
+			"0xffff9100",
+			"0xffffd600",
+			"0xff00e676",
+			"0xff00e5ff",
+			"0xff2979ff",
+			"0xffd500f9"
+		],
+		"debugcommandline": "-devmode +map \"$MAPFILE\"",
+		"debugexecutable": "test3_d.exe",
+		"engineversion": "5.3.0",
+		"filetypeblacklist": "bin, meta, collider",
+		"gridbasesize": 0.16,
 		"language": "Lua",
+		"majorgridlines": 8.0,
 		"name": "test3",
-		"password": "u3v[s:-l[1@FzIZn$6:smur^Od{.y{p#Dn<fqY)379KtdI_18H-gl$yI6,l>;RH2",
+		"runcommandline": "-devmode +map \"$MAPFILE\"",
+		"runexecutable": "test3.exe",
 		"template": "Common",
 		"uuid": "2ad8bd42-5347-467b-9f5f-f17856fa4b9a"
 	}

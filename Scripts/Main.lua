@@ -9,9 +9,31 @@ Steamworks.Initialize()
 --Create game menu
 local mainmenu = CreateGameMenu(game)
 
---Defien the post-processing effects we want to make visible in the options menu, in the order they should be added to the camera
-mainmenu:AddPostEffect("Bloom", "Effects/Bloom.fx", false)
-mainmenu:AddPostEffect("SSAO", "Effects/SSAO.fx", false)
+-- 初始化默认最高画质配置（仅在首次未设置时写入）
+if type(game.settings.video) ~= "table" then game.settings.video = {} end
+if game.settings.video.kuban_quality_preset ~= true then
+	game.settings.video.kuban_quality_preset = true
+	game.settings.video.msaa = 4
+	game.settings.video.textureanisotropy = 16
+	game.settings.video.shadowquality = 2
+	game.settings.video.tessellation = 4
+	game.settings.video.ssr = 3
+	game.settings.video.refraction = true
+	game.settings.video.terrainshadows = false
+	game.settings.video.clipmapsize = 2048
+	game.settings.video.clipmaparea = 16
+	game.settings.video.clipmapcount = 6
+end
+if SetAnisotropicFilter then SetAnisotropicFilter(game.settings.video.textureanisotropy or 16) end
+if game.world and game.settings.video.shadowquality then
+	game.world:SetShadowQuality(game.settings.video.shadowquality)
+end
+
+-- 按渲染顺序在选项菜单中注册高清后处理效果（默认全部启用最高画质）
+mainmenu:AddPostEffect("SSAO HD", "Effects/SSAO HD.fx", true)
+mainmenu:AddPostEffect("God Rays HD", "Effects/God Rays HD.fx", true)
+mainmenu:AddPostEffect("Bloom", "Effects/Bloom.fx", true)
+mainmenu:AddPostEffect("FXAA", "Effects/FXAA.fx", true)
 
 --Load a map
 if isstring(game.commandline["map"]) then
@@ -40,9 +62,9 @@ while true do
 		--Get the next event
 		local event = WaitEvent()
 		
-		--Change the scene
+		-- 切换场景（默认进入 20km kuban 海岛场景）
 		if event.id == EVENT_CHANGELEVEL then
-			local mapfile = "Maps/start.map"
+			local mapfile = "Maps/kuban.map"
 			if #event.text > 0 then mapfile = event.text end
 			game.scene = LoadScene(game.world, mapfile)
 			if game.scene then
