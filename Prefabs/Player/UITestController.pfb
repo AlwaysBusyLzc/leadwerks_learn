@@ -1,0 +1,36 @@
+{
+	"scene": {
+		"entities": [
+			{
+				"castshadows": false,
+				"collisiontype": 0,
+				"components": {
+					"UITestController": {}
+				},
+				"position": [
+					"0x0",
+					"0x40b9999a",
+					"0xc1400000"
+				],
+				"rotation": [
+					"0x41900000",
+					"0x0",
+					"0x0"
+				],
+				"scale": [
+					"0x3f800000",
+					"0x3f800000",
+					"0x3f800000"
+				],
+				"camera": {
+					"fov": 58.0,
+					"range": [
+						0.3,
+						1200.0
+					]
+				},
+				"name": "UITestCamera"
+			}
+		]
+	}
+}

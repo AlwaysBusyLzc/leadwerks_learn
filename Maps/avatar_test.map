@@ -1,0 +1,146 @@
+{
+	"scene": {
+		"entities": [
+			{
+				"castshadows": true,
+				"collisiontype": 0,
+				"color": [
+					1.65,
+					1.56,
+					1.42,
+					1.0
+				],
+				"damping": [
+					0.1,
+					0.1
+				],
+				"decallayers": 1,
+				"directionallight": {
+					"cascadedistance": [
+						6.0,
+						18.0,
+						50.0,
+						120.0
+					],
+					"range": [
+						-60.0,
+						60.0
+					],
+					"shadowmapsize": 2048,
+					"volumetricstrength": 0.0
+				},
+				"elasticity": 0.4,
+				"friction": [
+					0.5,
+					0.9
+				],
+				"gravity": true,
+				"navobstacle": false,
+				"physicsmode": 0,
+				"pickmode": 0,
+				"position": [
+					"0x0",
+					"0x0",
+					"0x0"
+				],
+				"reflection": true,
+				"renderlayers": 1,
+				"rotation": [
+					"0x42180000",
+					"0xc2100000",
+					"0x0"
+				],
+				"scale": [
+					"0x3f800000",
+					"0x3f800000",
+					"0x3f800000"
+				],
+				"sweptcollision": false,
+				"terrainblending": [
+					1.0,
+					1.0,
+					0.25
+				],
+				"terrainblendmode": false,
+				"uuid": "77a1b2c3-d4e5-4f6a-8b9c-001122334455",
+				"viewrange": 0.0
+			},
+			{
+				"castshadows": false,
+				"collisiontype": 0,
+				"position": [
+					"0x0",
+					"0x40066666",
+					"0xc0800000"
+				],
+				"prefab": {
+					"path": "Prefabs/Player/AvatarTestController.pfb"
+				},
+				"rotation": [
+					"0x41600000",
+					"0x0",
+					"0x0"
+				],
+				"scale": [
+					"0x3f800000",
+					"0x3f800000",
+					"0x3f800000"
+				],
+				"uuid": "77a1b2c3-d4e5-4f6a-8b9c-001122334466",
+				"viewrange": 0.0
+			}
+		],
+		"environment": {
+			"ambientlight": [
+				0.10,
+				0.12,
+				0.16
+			],
+			"diffusereflection": {
+				"path": "Materials/Environment/KubanSky/diffuse.dds"
+			},
+			"fog": true,
+			"fogangle": [
+				0.0,
+				12.0
+			],
+			"fogcolor": [
+				0.48,
+				0.64,
+				0.82,
+				1.0
+			],
+			"fogrange": [
+				90.0,
+				500.0
+			],
+			"gitransmission": 1.6,
+			"iblintensity": 0.62,
+			"skybox": {
+				"path": "Materials/Environment/KubanSky/skybox.dds"
+			},
+			"skyintensity": 0.85,
+			"specularreflection": {
+				"path": "Materials/Environment/KubanSky/specular.dds"
+			},
+			"sunangle": [
+				38.0,
+				-36.0
+			],
+			"suncolor": [
+				1.65,
+				1.56,
+				1.42
+			],
+			"tonemappingmode": 1
+		},
+		"extras": {
+			"editor": "5.3.0"
+		},
+		"groups": [
+			{ "id": "739846688", "name": "Brushes" },
+			{ "id": "739871856", "name": "Entities" },
+			{ "id": "739844752", "name": "Models" }
+		]
+	}
+}

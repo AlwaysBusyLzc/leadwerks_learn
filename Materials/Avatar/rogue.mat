@@ -1,0 +1,48 @@
+{
+	"material": {
+		"alphacutoff": 0.5,
+		"backfaceculling": true,
+		"backfacelighting": false,
+		"blendmode": 0,
+		"blendsmoothing": 0.5,
+		"depthmask": true,
+		"depthtest": true,
+		"displacement": [
+			0.0,
+			0.0
+		],
+		"displacementblend": 1.0,
+		"edgesoftness": 0.0,
+		"emission": [
+			0.0,
+			0.0,
+			0.0
+		],
+		"metallic": 0.1,
+		"nondirectional": false,
+		"normalscale": 1.0,
+		"occlusion": 1.0,
+		"opticaldensity": 1.0,
+		"pickmode": true,
+		"refractionmodel": 0,
+		"roughness": 0.66,
+		"saturation": 1.0,
+		"shaderfamily": "Shaders/PBR.fam",
+		"shadow": true,
+		"specularcolor": [
+			1.0,
+			1.0,
+			1.0
+		],
+		"specularweight": 0.26,
+		"tessellation": false,
+		"texture0": "./rogue_albedo.dds",
+		"texturescroll": [
+			0.0,
+			0.0,
+			0.0
+		],
+		"thickness": 0.25,
+		"vertexeffect": 0
+	}
+}

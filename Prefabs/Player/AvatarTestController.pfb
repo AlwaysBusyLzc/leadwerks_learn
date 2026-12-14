@@ -1,0 +1,36 @@
+{
+	"scene": {
+		"entities": [
+			{
+				"castshadows": false,
+				"collisiontype": 0,
+				"components": {
+					"AvatarTestController": {}
+				},
+				"position": [
+					"0x0",
+					"0x40066666",
+					"0xc0800000"
+				],
+				"rotation": [
+					"0x41600000",
+					"0x0",
+					"0x0"
+				],
+				"scale": [
+					"0x3f800000",
+					"0x3f800000",
+					"0x3f800000"
+				],
+				"camera": {
+					"fov": 44.0,
+					"range": [
+						0.2,
+						600.0
+					]
+				},
+				"name": "AvatarTestCamera"
+			}
+		]
+	}
+}

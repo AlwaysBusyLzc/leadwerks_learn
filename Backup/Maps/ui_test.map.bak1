@@ -1,0 +1,264 @@
+{
+	"scene": {
+		"entities": [
+			{
+				"matrix": [
+					"0x3f800000",
+					"0x0",
+					"0x0",
+					"0x0",
+					"0x0",
+					"0x3f800000",
+					"0x0",
+					"0x0",
+					"0x0",
+					"0x0",
+					"0x3f800000",
+					"0x0",
+					"0x0",
+					"0x40b9999a",
+					"0xc1400000",
+					"0x3f800000"
+				],
+				"navobstacle": false,
+				"position": [
+					"0x0",
+					"0x40b9999a",
+					"0xc1400000"
+				],
+				"prefab": {
+					"path": "Prefabs/Player/UITestController.pfb"
+				},
+				"quaternion": [
+					"0x0",
+					"0x0",
+					"0x0",
+					"0x3f800000"
+				],
+				"rotation": [
+					"0x41900000",
+					"0x0",
+					"0x0"
+				],
+				"scale": [
+					"0x3f800000",
+					"0x3f800000",
+					"0x3f800000"
+				],
+				"uuid": "a1b2c3d4-1111-4444-8888-1234567890ab",
+				"viewrange": 0.0
+			},
+			{
+				"castshadows": true,
+				"collisiontype": 0,
+				"color": [
+					2.0,
+					1.899999976158142,
+					1.7000000476837158,
+					1.0
+				],
+				"damping": [
+					0.10000000149011612,
+					0.10000000149011612
+				],
+				"decallayers": 1,
+				"directionallight": {
+					"cascadedistance": [
+						10.0,
+						20.0,
+						40.0,
+						80.0
+					],
+					"range": [
+						-500.0,
+						500.0
+					],
+					"shadowmapsize": 1024,
+					"volumetricstrength": 0.0
+				},
+				"elasticity": 0.4000000059604645,
+				"friction": [
+					0.5,
+					0.8999999761581421
+				],
+				"gravity": true,
+				"matrix": [
+					"0x3f51b3f4",
+					"0x32800000",
+					"0xbf12d5e5",
+					"0x0",
+					"0x3ef08fae",
+					"0x3f12d5ea",
+					"0x3f2bc74d",
+					"0x0",
+					"0x3ea8715a",
+					"0xbf51b3ef",
+					"0x3ef08fb8",
+					"0x0",
+					"0x0",
+					"0x0",
+					"0x0",
+					"0x3f800000"
+				],
+				"navobstacle": false,
+				"physicsmode": 0,
+				"pickmode": 0,
+				"position": [
+					"0x0",
+					"0x0",
+					"0x0"
+				],
+				"quaternion": [
+					"0xbee17926",
+					"0xbe8890bd",
+					"0x3e0e2ed1",
+					"0x3f5890a5"
+				],
+				"reflection": true,
+				"renderlayers": 1,
+				"rotation": [
+					"0x425c0000",
+					"0x420c0000",
+					"0x0"
+				],
+				"scale": [
+					"0x3f800000",
+					"0x3f800000",
+					"0x3f800000"
+				],
+				"sweptcollision": false,
+				"terrainblending": [
+					1.0,
+					1.0,
+					0.25
+				],
+				"terrainblendmode": false,
+				"uuid": "5733b9e3-48e1-4150-8cdb-169a0920754b",
+				"viewrange": 0.0
+			}
+		],
+		"environment": {
+			"ambientlight": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"diffusereflection": {
+				"path": "Materials/Environment/KubanSky/diffuse.dds"
+			},
+			"fog": false,
+			"fogangle": [
+				0.0,
+				15.0
+			],
+			"fogcolor": [
+				1.0,
+				1.0,
+				1.0,
+				1.0
+			],
+			"fogrange": [
+				0.0,
+				1000.0
+			],
+			"gitransmission": 2.0,
+			"iblintensity": 0.5,
+			"skybox": {
+				"path": "Materials/Environment/KubanSky/skybox.dds"
+			},
+			"skyintensity": 1.0,
+			"specularreflection": {
+				"path": "Materials/Environment/KubanSky/specular.dds"
+			},
+			"sunangle": [
+				55.0,
+				35.0
+			],
+			"suncolor": [
+				2.0,
+				1.899999976158142,
+				1.0
+			],
+			"tonemappingmode": 0
+		},
+		"extras": {
+			"editor": "5.3.0",
+			"viewports": [
+				{
+					"cameraposition": [
+						0.0,
+						83.1686,
+						-118.777
+					],
+					"camerarotation": [
+						35.0,
+						0.0,
+						0.0
+					],
+					"gridsize": 0,
+					"view": 0,
+					"zoom": 1.42815
+				},
+				{
+					"cameraposition": [
+						0.0,
+						0.0,
+						0.0
+					],
+					"camerarotation": [
+						90.0,
+						0.0,
+						0.0
+					],
+					"gridsize": 0,
+					"view": 3,
+					"zoom": 75.0
+				},
+				{
+					"cameraposition": [
+						0.2216,
+						-1.36768,
+						0.0
+					],
+					"camerarotation": [
+						0.0,
+						0.0,
+						0.0
+					],
+					"gridsize": 0,
+					"view": 5,
+					"zoom": 75.0
+				},
+				{
+					"cameraposition": [
+						0.0,
+						0.0,
+						0.0
+					],
+					"camerarotation": [
+						0.0,
+						90.0,
+						0.0
+					],
+					"gridsize": 0,
+					"view": 1,
+					"zoom": 75.0
+				}
+			]
+		},
+		"groups": [
+			{
+				"id": "747358416",
+				"name": "Brushes"
+			},
+			{
+				"id": "747389392",
+				"name": "Entities"
+			},
+			{
+				"id": "747360352",
+				"name": "Models"
+			}
+		]
+	}
+}
