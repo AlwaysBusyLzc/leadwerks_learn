@@ -36,8 +36,8 @@ mainmenu:AddPostEffect("Bloom", "Effects/Bloom.fx", true)
 mainmenu:AddPostEffect("FXAA", "Effects/FXAA.fx", true)
 
 --Load a map
-if isstring(game.commandline["map"]) then
-	local mapname = game.commandline["map"]
+local mapname = game.commandline["map"]
+if isstring(mapname) then
 	if mapname ~= "" then
 		game.scene = LoadScene(game.world, mapname)
 		if game.scene then
